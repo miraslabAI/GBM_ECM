@@ -1,0 +1,6 @@
+analysis	n_arrays	significant_probes	up	down	unique_unambiguous_symbols
+all_roster_arrays	418	3933	1764	2169	2603
+deduplicated_histology	380	3933	1764	2169	2603
+two_control_series	296	3933	1764	2169	2603
+GSE108474	249	3968	1891	2077	2618
+GSE50161	47	4794	2054	2740	3203

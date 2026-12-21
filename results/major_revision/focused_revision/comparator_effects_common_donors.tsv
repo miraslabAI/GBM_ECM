@@ -1,0 +1,127 @@
+cohort	comparison	method	signature	status	n_donors	n_positive	mean_difference	paired_standardized_mean	mean_difference_minus_ECM12
+GBM-Space Visium	LE vs CT	rank	ECM12	evaluated	4	1	-0.088898703455925		0.0
+GBM-Space Visium	LE vs CT	rank	M17	evaluated	4	1	-0.03843671828508375		0.050461985170841245
+GBM-Space Visium	LE vs CT	rank	core_matrisome	evaluated	4	3	0.008302457630634277		0.09720116108655927
+GBM-Space Visium	LE vs CT	rank	associated_matrisome	evaluated	4	4	0.023166265338659224		0.11206496879458422
+GBM-Space Visium	LE vs CT	rank	hallmark_EMT	evaluated	4	0	-0.04664228111505505		0.042256422340869945
+GBM-Space Visium	LE vs CT	rank	hallmark_angiogenesis	evaluated	4	0	-0.04348482936620708		0.04541387408971793
+GBM-Space Visium	LE vs CT	rank	Verhaak_MES	evaluated	4	0	-0.038179665803909274		0.05071903765201573
+GBM-Space Visium	LE vs CT	rank	Neftel_MESlike1	evaluated	4	0	-0.12660425156354901		-0.037705548107624026
+GBM-Space Visium	LE vs CT	rank	Neftel_MESlike2	evaluated	4	0	-0.07996892184019085		0.008929781615734152
+GBM-Space Visium	LE vs CT	z	ECM12	evaluated	4	0	-0.4416156127190645		0.0
+GBM-Space Visium	LE vs CT	z	M17	evaluated	4	0	-0.22623320148079173		0.21538241123827281
+GBM-Space Visium	LE vs CT	z	core_matrisome	evaluated	4	0	-0.11025190811933598		0.3313637045997285
+GBM-Space Visium	LE vs CT	z	associated_matrisome	evaluated	4	0	-0.07529283012412664		0.3663227825949379
+GBM-Space Visium	LE vs CT	z	hallmark_EMT	evaluated	4	0	-0.23022960978197182		0.21138600293709273
+GBM-Space Visium	LE vs CT	z	hallmark_angiogenesis	evaluated	4	0	-0.25935574009654105		0.18225987262252347
+GBM-Space Visium	LE vs CT	z	Verhaak_MES	evaluated	4	0	-0.23903148895793933		0.20258412376112522
+GBM-Space Visium	LE vs CT	z	Neftel_MESlike1	evaluated	4	0	-0.470963345750962		-0.029347733031897437
+GBM-Space Visium	LE vs CT	z	Neftel_MESlike2	evaluated	4	0	-0.3313196521029989		0.11029596061606563
+GBM-Space Visium	MVP vs CT	rank	ECM12	evaluated	2	0	-0.01679822802543635		0.0
+GBM-Space Visium	MVP vs CT	rank	M17	evaluated	2	1	0.0011856704950332989		0.01798389852046965
+GBM-Space Visium	MVP vs CT	rank	core_matrisome	evaluated	2	2	0.00940452516078945		0.0262027531862258
+GBM-Space Visium	MVP vs CT	rank	associated_matrisome	evaluated	2	1	0.0071893781423569		0.02398760616779325
+GBM-Space Visium	MVP vs CT	rank	hallmark_EMT	evaluated	2	0	-0.0186679661273956		-0.0018697381019592498
+GBM-Space Visium	MVP vs CT	rank	hallmark_angiogenesis	evaluated	2	1	-0.0216083824634552		-0.004810154438018852
+GBM-Space Visium	MVP vs CT	rank	Verhaak_MES	evaluated	2	0	-0.0127564370632171		0.00404179096221925
+GBM-Space Visium	MVP vs CT	rank	Neftel_MESlike1	evaluated	2	0	-0.0427329540252685		-0.02593472599983215
+GBM-Space Visium	MVP vs CT	rank	Neftel_MESlike2	evaluated	2	0	-0.08002156019210815		-0.06322333216667181
+GBM-Space Visium	MVP vs CT	z	ECM12	evaluated	2	0	-0.09928559856814906		0.0
+GBM-Space Visium	MVP vs CT	z	M17	evaluated	2	1	0.010861958869894502		0.11014755743804355
+GBM-Space Visium	MVP vs CT	z	core_matrisome	evaluated	2	2	0.01144840706215295		0.110734005630302
+GBM-Space Visium	MVP vs CT	z	associated_matrisome	evaluated	2	0	-0.01466945953683375		0.0846161390313153
+GBM-Space Visium	MVP vs CT	z	hallmark_EMT	evaluated	2	0	-0.0566144825087097		0.04267111605943935
+GBM-Space Visium	MVP vs CT	z	hallmark_angiogenesis	evaluated	2	1	-0.08236731393695924		0.016918284631189807
+GBM-Space Visium	MVP vs CT	z	Verhaak_MES	evaluated	2	0	-0.060561713947734346		0.038723884620414706
+GBM-Space Visium	MVP vs CT	z	Neftel_MESlike1	evaluated	2	0	-0.1377512457383829		-0.03846564717023385
+GBM-Space Visium	MVP vs CT	z	Neftel_MESlike2	evaluated	2	0	-0.34075265696374935		-0.24146705839560031
+GBM-Space nuclei	Endothelial vs malignant	mean_nuclear_z	ECM12	evaluated	12	12	0.45103764645262073	1.7004592350868464	0.0
+GBM-Space nuclei	Endothelial vs malignant	mean_nuclear_z	M17	evaluated	12	12	0.45062919098462	1.913614082925576	-0.000408455468000668
+GBM-Space nuclei	Endothelial vs malignant	mean_nuclear_z	core_matrisome	evaluated	12	12	0.28645167342049843	2.74988087428044	-0.16458597303212238
+GBM-Space nuclei	Endothelial vs malignant	mean_nuclear_z	associated_matrisome	evaluated	12	12	0.11631023106723347	3.459172536876543	-0.33472741538538736
+GBM-Space nuclei	Endothelial vs malignant	mean_nuclear_z	hallmark_EMT	evaluated	12	12	0.25761301321503466	2.1094213247825575	-0.1934246332375861
+GBM-Space nuclei	Endothelial vs malignant	mean_nuclear_z	hallmark_angiogenesis	evaluated	12	12	0.28138147603843633	1.7477726634370279	-0.16965617041418446
+GBM-Space nuclei	Endothelial vs malignant	mean_nuclear_z	Verhaak_MES	evaluated	12	12	0.2770149066920036	2.8063975069826523	-0.1740227397606172
+GBM-Space nuclei	Endothelial vs malignant	mean_nuclear_z	Neftel_MESlike1	evaluated	12	12	0.38900940780082255	1.6623045658154039	-0.062028238651798205
+GBM-Space nuclei	Endothelial vs malignant	mean_nuclear_z	Neftel_MESlike2	evaluated	12	12	0.20834739430040952	1.770037359007112	-0.2426902521522112
+GBM-Space nuclei	Endothelial vs malignant	pseudobulk_rank	ECM12	evaluated	12	8	0.014892443891682797	0.28750561656541135	0.0
+GBM-Space nuclei	Endothelial vs malignant	pseudobulk_rank	M17	evaluated	12	8	0.021415100806306386	0.35930836114518316	0.006522656914623587
+GBM-Space nuclei	Endothelial vs malignant	pseudobulk_rank	core_matrisome	evaluated	12	4	-0.01512715412097764	-0.5173891244317887	-0.030019598012660437
+GBM-Space nuclei	Endothelial vs malignant	pseudobulk_rank	associated_matrisome	evaluated	12	11	0.017471617854463387	2.2291713257161745	0.0025791739627805932
+GBM-Space nuclei	Endothelial vs malignant	pseudobulk_rank	hallmark_EMT	evaluated	12	8	0.00545721081792376	0.14728163314733875	-0.00943523307375904
+GBM-Space nuclei	Endothelial vs malignant	pseudobulk_rank	hallmark_angiogenesis	evaluated	12	11	0.04808059124744741	1.9620627512999753	0.03318814735576462
+GBM-Space nuclei	Endothelial vs malignant	pseudobulk_rank	Verhaak_MES	evaluated	12	10	0.04390261239188675	1.1528464140806403	0.02901016850020395
+GBM-Space nuclei	Endothelial vs malignant	pseudobulk_rank	Neftel_MESlike1	evaluated	12	9	0.026411213692030127	0.4224892781405161	0.011518769800347323
+GBM-Space nuclei	Endothelial vs malignant	pseudobulk_rank	Neftel_MESlike2	evaluated	12	5	-0.017040401893259158	-0.3993237184488812	-0.03193284578494195
+GBM-Space nuclei	Pericytes vs malignant	mean_nuclear_z	ECM12	evaluated	12	12	1.3726085312947698	1.6164728167347013	0.0
+GBM-Space nuclei	Pericytes vs malignant	mean_nuclear_z	M17	evaluated	12	12	1.1952515399405972	2.2588954317255387	-0.17735699135417268
+GBM-Space nuclei	Pericytes vs malignant	mean_nuclear_z	core_matrisome	evaluated	12	12	0.4776546184811543	3.139519145698709	-0.8949539128136156
+GBM-Space nuclei	Pericytes vs malignant	mean_nuclear_z	associated_matrisome	evaluated	12	12	0.07828289999336101	2.9226199512672175	-1.2943256313014089
+GBM-Space nuclei	Pericytes vs malignant	mean_nuclear_z	hallmark_EMT	evaluated	12	12	0.6617856596712988	2.7526040354509895	-0.7108228716234711
+GBM-Space nuclei	Pericytes vs malignant	mean_nuclear_z	hallmark_angiogenesis	evaluated	12	12	0.5764064755701884	1.866117023166431	-0.7962020557245815
+GBM-Space nuclei	Pericytes vs malignant	mean_nuclear_z	Verhaak_MES	evaluated	12	12	0.2775931608364613	2.5126996377023287	-1.0950153704583088
+GBM-Space nuclei	Pericytes vs malignant	mean_nuclear_z	Neftel_MESlike1	evaluated	12	11	0.4006415502804859	1.928532300386595	-0.9719669810142838
+GBM-Space nuclei	Pericytes vs malignant	mean_nuclear_z	Neftel_MESlike2	evaluated	12	10	0.07722121190130536	0.6554812626084586	-1.2953873193934642
+GBM-Space nuclei	Pericytes vs malignant	pseudobulk_rank	ECM12	evaluated	12	11	0.07589243894755528	1.2840800497847569	0.0
+GBM-Space nuclei	Pericytes vs malignant	pseudobulk_rank	M17	evaluated	12	12	0.1469544313279169	2.9105327583978857	0.07106199238036162
+GBM-Space nuclei	Pericytes vs malignant	pseudobulk_rank	core_matrisome	evaluated	12	8	0.018394881095756033	0.8003310970754789	-0.05749755785179924
+GBM-Space nuclei	Pericytes vs malignant	pseudobulk_rank	associated_matrisome	evaluated	12	12	0.022775121735125775	2.4952256441624807	-0.05311731721242949
+GBM-Space nuclei	Pericytes vs malignant	pseudobulk_rank	hallmark_EMT	evaluated	12	11	0.04747579423468263	1.718890335871114	-0.028416644712872637
+GBM-Space nuclei	Pericytes vs malignant	pseudobulk_rank	hallmark_angiogenesis	evaluated	12	12	0.06236086688171923	2.156006250945534	-0.013531572065836042
+GBM-Space nuclei	Pericytes vs malignant	pseudobulk_rank	Verhaak_MES	evaluated	12	10	0.03282909573618614	0.8820548438487751	-0.04306334321136913
+GBM-Space nuclei	Pericytes vs malignant	pseudobulk_rank	Neftel_MESlike1	evaluated	12	11	0.020601825870255084	0.4032779479784276	-0.0552906130773002
+GBM-Space nuclei	Pericytes vs malignant	pseudobulk_rank	Neftel_MESlike2	evaluated	12	2	-0.043664252260853485	-1.470335020857562	-0.11955669120840877
+GSE182109	Endothelial vs malignant	pseudobulk_rank	ECM12	evaluated	4	4	0.0390019759746573		0.0
+GSE182109	Endothelial vs malignant	pseudobulk_rank	M17	evaluated	4	4	0.08280483035630265		0.04380285438164535
+GSE182109	Endothelial vs malignant	pseudobulk_rank	core_matrisome	evaluated	4	3	0.010322475108383649		-0.02867950086627365
+GSE182109	Endothelial vs malignant	pseudobulk_rank	associated_matrisome	evaluated	4	4	0.013888291667214675		-0.025113684307442624
+GSE182109	Endothelial vs malignant	pseudobulk_rank	hallmark_EMT	evaluated	4	3	0.02248339454197575		-0.016518581432681548
+GSE182109	Endothelial vs malignant	pseudobulk_rank	hallmark_angiogenesis	evaluated	4	4	0.0726439137715327		0.0336419377968754
+GSE182109	Endothelial vs malignant	pseudobulk_rank	Verhaak_MES	evaluated	4	4	0.0807167685775535		0.041714792602896206
+GSE182109	Endothelial vs malignant	pseudobulk_rank	Neftel_MESlike1	evaluated	4	2	-0.0028309071448734255		-0.04183288311953073
+GSE182109	Endothelial vs malignant	pseudobulk_rank	Neftel_MESlike2	evaluated	4	1	-0.02196307513376395		-0.06096505110842125
+GSE182109	Pericytes vs malignant	pseudobulk_rank	ECM12	evaluated	8	8	0.0663822772585181	2.223064418123369	0.0
+GSE182109	Pericytes vs malignant	pseudobulk_rank	M17	evaluated	8	8	0.15509186542397196	2.0340845617329184	0.08870958816545388
+GSE182109	Pericytes vs malignant	pseudobulk_rank	core_matrisome	evaluated	8	6	0.02889627225838775	0.9807563794771884	-0.03748600500013034
+GSE182109	Pericytes vs malignant	pseudobulk_rank	associated_matrisome	evaluated	8	6	0.013335642051802963	0.5890041513391843	-0.05304663520671513
+GSE182109	Pericytes vs malignant	pseudobulk_rank	hallmark_EMT	evaluated	8	8	0.0544449633278808	1.4268437763098627	-0.011937313930637296
+GSE182109	Pericytes vs malignant	pseudobulk_rank	hallmark_angiogenesis	evaluated	8	6	0.03137505031416958	0.8773242402216345	-0.03500722694434852
+GSE182109	Pericytes vs malignant	pseudobulk_rank	Verhaak_MES	evaluated	8	6	0.05127813338594819	1.0319005510319619	-0.015104143872569909
+GSE182109	Pericytes vs malignant	pseudobulk_rank	Neftel_MESlike1	evaluated	8	6	0.01655147294731255	0.6033116201734432	-0.04983080431120555
+GSE182109	Pericytes vs malignant	pseudobulk_rank	Neftel_MESlike2	evaluated	8	2	-0.03798998506657311	-0.912249826938984	-0.10437226232509121
+Ivy GAP	LE vs CT	rank	ECM12	evaluated	8	0	-0.13523809943375387	-1.9141678688652257	0.0
+Ivy GAP	LE vs CT	rank	M17	evaluated	8	0	-0.09437348012264747	-2.5585206121437785	0.040864619311106375
+Ivy GAP	LE vs CT	rank	core_matrisome	evaluated	8	0	-0.03706375831902661	-2.286159513761211	0.09817434111472723
+Ivy GAP	LE vs CT	rank	associated_matrisome	evaluated	8	3	-0.007404857839487752	-0.4871462082066176	0.1278332415942661
+Ivy GAP	LE vs CT	rank	hallmark_EMT	evaluated	8	1	-0.06475970995662503	-1.651872002919763	0.07047838947712881
+Ivy GAP	LE vs CT	rank	hallmark_angiogenesis	evaluated	8	0	-0.09384439882364917	-2.12941726350083	0.04139370061010468
+Ivy GAP	LE vs CT	rank	Verhaak_MES	evaluated	8	1	-0.0739180593764154	-1.3252894072244406	0.061320040057338446
+Ivy GAP	LE vs CT	rank	Neftel_MESlike1	evaluated	8	1	-0.06819948720659756	-0.9954099999400873	0.06703861222715628
+Ivy GAP	LE vs CT	rank	Neftel_MESlike2	evaluated	8	3	-0.011937909706068887	-0.4020026844889382	0.12330018972768497
+Ivy GAP	LE vs CT	z	ECM12	evaluated	8	0	-0.9962971622512031	-1.9451494658563713	0.0
+Ivy GAP	LE vs CT	z	M17	evaluated	8	1	-0.4072431913811281	-1.441637617475781	0.5890539708700752
+Ivy GAP	LE vs CT	z	core_matrisome	evaluated	8	0	-0.18295679843445634	-2.162907599315683	0.8133403638167469
+Ivy GAP	LE vs CT	z	associated_matrisome	evaluated	8	4	-0.0008728519921332514	-0.007607615188558303	0.99542431025907
+Ivy GAP	LE vs CT	z	hallmark_EMT	evaluated	8	1	-0.3786533368771483	-1.3933066922842865	0.6176438253740549
+Ivy GAP	LE vs CT	z	hallmark_angiogenesis	evaluated	8	0	-0.6005816251883956	-2.0677125365376425	0.3957155370628076
+Ivy GAP	LE vs CT	z	Verhaak_MES	evaluated	8	1	-0.4592751161265287	-0.9923146773521356	0.5370220461246745
+Ivy GAP	LE vs CT	z	Neftel_MESlike1	evaluated	8	1	-0.7759334983473539	-1.0303333309852176	0.22036366390384934
+Ivy GAP	LE vs CT	z	Neftel_MESlike2	evaluated	8	5	0.0794882392509409	0.28443245206760714	1.0757854015021442
+Ivy GAP	MVP vs CT	rank	ECM12	evaluated	9	9	0.1215767434453555	2.8123890601050787	0.0
+Ivy GAP	MVP vs CT	rank	M17	evaluated	9	9	0.21195010298943473	5.809553734001958	0.09037335954407924
+Ivy GAP	MVP vs CT	rank	core_matrisome	evaluated	9	9	0.05481462216817309	3.6450562824883113	-0.06676212127718242
+Ivy GAP	MVP vs CT	rank	associated_matrisome	evaluated	9	9	0.034125251201907486	4.069374888566522	-0.08745149224344802
+Ivy GAP	MVP vs CT	rank	hallmark_EMT	evaluated	9	9	0.07783509999111032	2.4168612150154503	-0.043741643454245166
+Ivy GAP	MVP vs CT	rank	hallmark_angiogenesis	evaluated	9	9	0.09859439218829268	2.9642661525784533	-0.02298235125706283
+Ivy GAP	MVP vs CT	rank	Verhaak_MES	evaluated	9	9	0.1061673072145966	3.6326529383337847	-0.015409436230758923
+Ivy GAP	MVP vs CT	rank	Neftel_MESlike1	evaluated	9	5	0.016790645583202098	0.38330710866642675	-0.10478609786215341
+Ivy GAP	MVP vs CT	rank	Neftel_MESlike2	evaluated	9	4	-0.002720534448595244	-0.10419422468923856	-0.12429727789395074
+Ivy GAP	MVP vs CT	z	ECM12	evaluated	9	9	0.960331607124342	2.912688626113359	0.0
+Ivy GAP	MVP vs CT	z	M17	evaluated	9	9	1.3555492456371905	4.518831734204631	0.3952176385128483
+Ivy GAP	MVP vs CT	z	core_matrisome	evaluated	9	9	0.34707003091638505	2.5072428569366387	-0.613261576207957
+Ivy GAP	MVP vs CT	z	associated_matrisome	evaluated	9	9	0.19286184926588787	1.9371250167758443	-0.7674697578584542
+Ivy GAP	MVP vs CT	z	hallmark_EMT	evaluated	9	9	0.6407557073917872	2.7365146059109895	-0.3195758997325548
+Ivy GAP	MVP vs CT	z	hallmark_angiogenesis	evaluated	9	9	0.7587834739789013	3.0133569408042638	-0.20154813314544048
+Ivy GAP	MVP vs CT	z	Verhaak_MES	evaluated	9	9	0.9927711485506764	4.100725033297895	0.03243954142633444
+Ivy GAP	MVP vs CT	z	Neftel_MESlike1	evaluated	9	7	0.2951818147130939	0.5632088902774931	-0.6651497924112482
+Ivy GAP	MVP vs CT	z	Neftel_MESlike2	evaluated	9	8	0.1472395056811194	0.6293825095489687	-0.8130921014432225

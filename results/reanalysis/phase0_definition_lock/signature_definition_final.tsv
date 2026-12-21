@@ -1,0 +1,13 @@
+signature_order	gene	signature_definition	score_rule	outcome_selection_used	locked_for_phase0
+1	MMP2	ECM_MMP2_12_gene_v1	mean of within-dataset standardized expression values across available signature genes	False	True
+2	FN1	ECM_MMP2_12_gene_v1	mean of within-dataset standardized expression values across available signature genes	False	True
+3	MMP9	ECM_MMP2_12_gene_v1	mean of within-dataset standardized expression values across available signature genes	False	True
+4	ITGB1	ECM_MMP2_12_gene_v1	mean of within-dataset standardized expression values across available signature genes	False	True
+5	PXDN	ECM_MMP2_12_gene_v1	mean of within-dataset standardized expression values across available signature genes	False	True
+6	COL1A1	ECM_MMP2_12_gene_v1	mean of within-dataset standardized expression values across available signature genes	False	True
+7	SPP1	ECM_MMP2_12_gene_v1	mean of within-dataset standardized expression values across available signature genes	False	True
+8	SPARC	ECM_MMP2_12_gene_v1	mean of within-dataset standardized expression values across available signature genes	False	True
+9	TIMP1	ECM_MMP2_12_gene_v1	mean of within-dataset standardized expression values across available signature genes	False	True
+10	TIMP2	ECM_MMP2_12_gene_v1	mean of within-dataset standardized expression values across available signature genes	False	True
+11	VIM	ECM_MMP2_12_gene_v1	mean of within-dataset standardized expression values across available signature genes	False	True
+12	CHI3L1	ECM_MMP2_12_gene_v1	mean of within-dataset standardized expression values across available signature genes	False	True

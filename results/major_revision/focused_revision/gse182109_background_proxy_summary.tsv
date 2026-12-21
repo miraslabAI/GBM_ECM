@@ -1,0 +1,8 @@
+sensitivity	fraction_subtracted	n_donors	mean_difference	n_positive
+both_arms	0.05	8	0.0990649650675909	8
+both_arms	0.1	8	0.1092527267666154	8
+both_arms	0.2	8	0.14219343805214896	8
+none	0.0	8	0.06638227725851813	8
+pericytes_only	0.05	8	0.05288252000805027	8
+pericytes_only	0.1	8	0.033346246758983365	6
+pericytes_only	0.2	8	0.02419886936873357	6

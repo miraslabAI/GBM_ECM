@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the associated manuscript."
+type: software
+title: "Pericyte enrichment of an extracellular matrix-associated transcriptional panel in glioblastoma: a multicohort cellular and spatial analysis"
+authors:
+  - family-names: Momayes
+    given-names: Mahdieh
+  - family-names: Hariri
+    given-names: Amirali
+  - family-names: Rahimmanesh
+    given-names: Ilnaz
+  - family-names: Sirous
+    given-names: Hajar
+  - family-names: Mirian
+    given-names: Mina
+version: 2.0.0
+license: MIT
+keywords:
+  - glioblastoma
+  - extracellular matrix
+  - pericytes
+  - spatial transcriptomics
+  - single-cell transcriptomics

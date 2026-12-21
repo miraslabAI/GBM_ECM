@@ -1,0 +1,10 @@
+network	cutoff	n_genes	n_connected	n_isolates	n_edges	n_components
+functional	400	2072	1984	88	25886	92
+functional	700	2072	1422	650	6880	690
+functional	900	2072	1013	1059	2789	1112
+functional_nontext_supported	400	2072	1955	117	24244	124
+functional_nontext_supported	700	2072	1392	680	6725	721
+functional_nontext_supported	900	2072	1003	1069	2771	1121
+physical	400	2072	1369	703	4704	755
+physical	700	2072	898	1174	1721	1243
+physical	900	2072	667	1405	937	1502

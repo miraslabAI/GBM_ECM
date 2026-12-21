@@ -1,0 +1,10 @@
+cohort	scope	n	n_os	deaths	age_q1	age_median	age_q3	age_missing	female	male	sex_missing	IDHwt	IDHmut	IDH_missing	MGMT_methylated	MGMT_unmethylated	MGMT_missing	radiation_yes	radiation_no	radiation_missing	TMZ_yes	TMZ_no	TMZ_missing	median_followup_days
+TCGA	histologic	152	152	120	52.0533880903491	60.8761122518823	70.2799452429843	0	54	98	0	142	8	2	0	0	152	115	28	9	97	46	9	958
+TCGA	strict_IDHwt	142	142	114	53.3778234086243	62.4681724845996	71.0041067761807	0	52	90	0	142	0	0	0	0	142	106	28	8	89	45	8	
+TCGA	strict_cox_common_cases	142	142	114	53.3778234086243	62.4681724845996	71.0041067761807	0	52	90	0	142	0	0	0	0	142	106	28	8	89	45	8	
+CGGA_325	histologic	85	85	73	42	51	57	0	32	53	0	74	11	0	32	51	2	71	11	3	61	21	3	3817
+CGGA_325	strict_IDHwt	73	73	64	44	54	59	0	26	47	0	73	0	0	23	48	2	63	7	3	52	18	3	4435
+CGGA_325	strict_cox_common_cases	73	73	64	44	54	59	0	26	47	0	73	0	0	23	48	2	63	7	3	52	18	3	4435
+CGGA_693	histologic	133	133	110	45	55	62	0	52	80	1	105	21	7	63	54	16	110	19	4	109	19	5	2068
+CGGA_693	strict_IDHwt	104	104	92	47	56.5	63	0	43	60	1	104	0	0	52	39	13	85	15	4	85	14	5	2068
+CGGA_693	strict_cox_common_cases	103	103	91	47.5	57	63	0	43	60	0	103	0	0	52	39	12	84	15	4	84	14	5	2068

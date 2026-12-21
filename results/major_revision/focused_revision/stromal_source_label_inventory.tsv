@@ -1,0 +1,104 @@
+population	subpopulation	n_profiles	n_donors	cohort
+Astrocytes	Ambiguous (astrocytes)	2499	11	GBM-Space
+Astrocytes	Deep layer astrocytes	209	9	GBM-Space
+Astrocytes	Homeostatic astrocytes 2	583	12	GBM-Space
+Astrocytes	Inflammatory astrocytes 1	1306	12	GBM-Space
+Astrocytes	Inflammatory astrocytes 2	381	11	GBM-Space
+Astrocytes	Neural-support astrocytes	2461	12	GBM-Space
+Endothelial	Endothelial (CNA-associated)	445	12	GBM-Space
+Endothelial	Endothelial (Other)	433	12	GBM-Space
+Endothelial	Endothelial (arteriole)	560	12	GBM-Space
+Endothelial	Endothelial (capillary)	632	12	GBM-Space
+Endothelial	Endothelial (venule)	171	12	GBM-Space
+Lymphocytes	Ambiguous (lymphocyte)	357	11	GBM-Space
+Lymphocytes	B cells	262	11	GBM-Space
+Lymphocytes	CD4+ TEM cells	1543	12	GBM-Space
+Lymphocytes	CD8+ T cells	605	12	GBM-Space
+Lymphocytes	CD8+ T cells (cytotoxic)	1586	12	GBM-Space
+Lymphocytes	Dendritic cells	294	12	GBM-Space
+Lymphocytes	HSP-response T cells	415	12	GBM-Space
+Lymphocytes	IFN-response T cells	135	11	GBM-Space
+Lymphocytes	NK cells 1	1123	12	GBM-Space
+Lymphocytes	NK cells 2	284	12	GBM-Space
+Lymphocytes	Naïve T cells	360	12	GBM-Space
+Lymphocytes	Plasma cells	21	7	GBM-Space
+Lymphocytes	Proliferative T cells	132	12	GBM-Space
+Lymphocytes	T reg	188	12	GBM-Space
+Malignant	AC	117705	12	GBM-Space
+Malignant	AC, MES	64506	12	GBM-Space
+Malignant	Cycling cells	26250	12	GBM-Space
+Malignant	MES	86976	12	GBM-Space
+Malignant	NPC, MES	13268	12	GBM-Space
+Malignant	NPC1	5010	12	GBM-Space
+Malignant	NPC1, OPC	76679	12	GBM-Space
+Malignant	NPC2	101044	12	GBM-Space
+Malignant	OPC	148849	12	GBM-Space
+Malignant	OPC, NPC2	16988	11	GBM-Space
+Myeloid	Ambiguous (TAMs)	12591	12	GBM-Space
+Myeloid	Angiogenic TAMs	8663	12	GBM-Space
+Myeloid	Anti-inflammatory TAMs	6864	12	GBM-Space
+Myeloid	Astrocyte-like TAMs	6263	12	GBM-Space
+Myeloid	Interferon TAMs	4684	12	GBM-Space
+Myeloid	Monocytes	8091	12	GBM-Space
+Myeloid	Pro-inflammatory TAMs	30017	12	GBM-Space
+Myeloid	Proliferative TAMs	2875	12	GBM-Space
+Myeloid	RTN1+ TAMs	8267	12	GBM-Space
+Myeloid	Resident BAM TAMs	4906	12	GBM-Space
+Myeloid	Resident-TAMs	8236	12	GBM-Space
+Myeloid	Stress-response TAMs	1463	11	GBM-Space
+Neurons (Exc)	Ambiguous (neurons)	649	12	GBM-Space
+Neurons (Exc)	Exc L2-3 IT	11367	11	GBM-Space
+Neurons (Exc)	Exc L4 IT	782	10	GBM-Space
+Neurons (Exc)	Exc L4-5 IT	7148	12	GBM-Space
+Neurons (Exc)	Exc L5 ET	115	10	GBM-Space
+Neurons (Exc)	Exc L5-6 NP	610	10	GBM-Space
+Neurons (Exc)	Exc L6 Car3	490	9	GBM-Space
+Neurons (Exc)	Exc L6 IT	1997	10	GBM-Space
+Neurons (Exc)	Exc L6CT	1103	12	GBM-Space
+Neurons (Exc)	Exc L6b	1115	12	GBM-Space
+Neurons (Inh)	Inh Chandelier	603	10	GBM-Space
+Neurons (Inh)	Inh LAMP5	1576	12	GBM-Space
+Neurons (Inh)	Inh PAX6	391	10	GBM-Space
+Neurons (Inh)	Inh PVALB	2648	12	GBM-Space
+Neurons (Inh)	Inh RELN	1873	12	GBM-Space
+Neurons (Inh)	Inh SST	4867	12	GBM-Space
+Neurons (Inh)	Inh SST (Chodl)	61	9	GBM-Space
+Neurons (Inh)	Inh VIP	4547	12	GBM-Space
+OPCs	OPCs	13900	12	GBM-Space
+OPCs	OPCs (differentiating)	191	8	GBM-Space
+Oligodendrocytes	Ambiguous (oligo.)	33913	12	GBM-Space
+Oligodendrocytes	Oligodendrocytes 1	72820	12	GBM-Space
+Oligodendrocytes	Oligodendrocytes 2	71506	12	GBM-Space
+Pericytes	Pericytes 1	846	12	GBM-Space
+Pericytes	Pericytes 2	510	12	GBM-Space
+Undefined	Undefined 1	978	11	GBM-Space
+Undefined	Undefined 2	894	12	GBM-Space
+Undefined	Undefined 3	433	12	GBM-Space
+Undefined	Undefined 4	1006	10	GBM-Space
+Undefined	Undefined 5	119	7	GBM-Space
+Undefined	Undefined 6	2790	12	GBM-Space
+Undefined	Undefined 7	4322	12	GBM-Space
+VLMC	VLMC	1346	12	GBM-Space
+Vascular-associated	Ambiguous (vascular)	633	12	GBM-Space
+BCells		604	10	GSE182109
+Endo		891	11	GSE182109
+Glioma		40019	11	GSE182109
+Myeloid	AP-microglia	2143	10	GSE182109
+Myeloid	DCs	793	10	GSE182109
+Myeloid	MDSC	1878	11	GSE182109
+Myeloid	Proliferating	471	10	GSE182109
+Myeloid	a-microglia	1517	11	GSE182109
+Myeloid	h-microglia	10285	11	GSE182109
+Myeloid	i-microglia	14689	11	GSE182109
+Myeloid	s-mac 1	7256	11	GSE182109
+Myeloid	s-mac 2	1108	11	GSE182109
+Myeloid		4589	11	GSE182109
+Oligo		936	9	GSE182109
+Other		201	4	GSE182109
+Pericytes		1731	10	GSE182109
+TCells	CD4 TCells	329	9	GSE182109
+TCells	CD8 TCells	2462	11	GSE182109
+TCells	NKCells	430	11	GSE182109
+TCells	Naiive TCells	1255	11	GSE182109
+TCells	Tregs	492	10	GSE182109
+TCells		371	11	GSE182109
